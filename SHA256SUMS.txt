@@ -1,0 +1,1 @@
+e078f2ae44e5e51a056d8a17eaf6fff1793100ba593b4d6aa23e6eda7640fa52  RFID-IoTC-Console-1.1.0-Win.zip
